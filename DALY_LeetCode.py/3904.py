@@ -10,7 +10,6 @@ min(nums[i..n - 1]) is the smallest value among the elements from index i to ind
 An index i is called stable if its instability score is less than or equal to k.
 
 Return the smallest stable index. If no such index exists, return -1.
-
  
 
 Example 1:
