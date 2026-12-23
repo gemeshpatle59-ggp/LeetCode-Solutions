@@ -4,6 +4,7 @@ Given a string s and an integer k, partition s into k substrings such that the l
 
 Return the minimum number of letter changes required.
 
+
 A semi-palindrome is a special type of string that can be divided into palindromes based on a repeating pattern. To check if a string is a semi-palindrome:​
 
 
