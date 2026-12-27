@@ -11,6 +11,7 @@ An index i is called stable if its instability score is less than or equal to k.
 
 Return the smallest stable index. If no such index exists, return -1.
 
+
 Example 1:
 
 Input: nums = [5,0,1,4], k = 3
