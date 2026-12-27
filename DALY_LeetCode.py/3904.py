@@ -13,7 +13,6 @@ Return the smallest stable index. If no such index exists, return -1.
 
 Example 1:
 
-
 Input: nums = [5,0,1,4], k = 3
 
 Output: 3
